@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --font-display: "Oswald", "Manrope", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: #e8e4dc; color: #262626; }
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li, span, dd { text-wrap: pretty; }
+
+.rail-scroll { scrollbar-width: thin; scrollbar-color: #a8a29e transparent; }
+.rail-scroll::-webkit-scrollbar { height: 8px; }
+.rail-scroll::-webkit-scrollbar-thumb { background: #a8a29e; border-radius: 999px; }
+.rail-scroll::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes fly-arc { 0% { transform: translate(0,0) scale(1) rotate(0deg); opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(0.18) rotate(18deg); opacity: 0.9; } }
+.fly-clone { animation: fly-arc 0.65s cubic-bezier(0.3, 0.7, 0.4, 1) forwards; }
+
+@keyframes badge-pop { 0% { transform: scale(1); } 40% { transform: scale(1.6); } 100% { transform: scale(1); } }
+.badge-pop { animation: badge-pop 0.45s ease; }
+
+@keyframes sway { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+.garment-sway { transform-origin: top center; animation: sway 5s ease-in-out infinite; }
+.garment-sway:hover { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .garment-sway, .fly-clone, .badge-pop { animation: none; }
+}
