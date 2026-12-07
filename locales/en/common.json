@@ -1,1 +1,262 @@
-{"aboutText":"Hangar started as one rail in a concrete workshop: heavy fleece, honest canvas, colours that do not shout. Every piece is cut oversized, sewn to last, and hung where you can see it — no hidden shelves, no fuss.","aboutTitle":"Built like a workshop, worn like a favourite","addToCart":"Add to cart","added":"Added to cart","backToShop":"Back to the shop","brandTag":"EST. 2026 — WORKWEAR & HEAVY FLEECE","careLabel":"Care","careValue":"Machine wash cold, hang dry","cartBrowse":"Browse the rail","cartEmpty":"Your cart is empty.","cartEmptyHint":"Pick something off the rail and it will fly in here.","cartTitle":"Your cart","catHoodie":"Hoodie","catJacket":"Jacket","checkout":"Checkout","checkoutAddress":"Street address","checkoutCity":"City","checkoutEmail":"Email","checkoutName":"Full name","checkoutTitle":"Demo checkout","clearCart":"Clear cart","close":"Close","colorLabel":"Colour","continueShopping":"Continue shopping","demoNote":"Demo store — prices are examples, no real payment is taken.","errAddress":"Please enter a street address.","errCity":"Please enter a city.","errEmail":"Please enter a valid email address.","errName":"Please enter your name.","fabricLabel":"Fabric","fabricValue":"Heavyweight fleece / cotton canvas","filterAll":"All","filterHoodies":"Hoodies","filterJackets":"Jackets","fitLabel":"Fit","fitValue":"Relaxed, true to size","footerContact":"Contact us","footerHelp":"Help","footerNote":"HANGAR — demo store. Original rebuild from a Facebook reel. Not affiliated with SmartDuke Technologies or Shopify.","footerRights":"All rights reserved.","footerShipping":"Shipping & returns","footerShop":"Shop","gridSub":"The same rail pieces, in a grid — quick-add straight from here.","gridTitle":"Shop all","heroCtaBrowse":"Browse the rail","heroCtaHow":"How it works","heroKicker":"HANGAR FOR SHOPIFY — DEMO STORE","heroStat1":"9 garments","heroStat1Sub":"hoodies & jackets","heroStat2":"Free shipping","heroStat2Sub":"on demo orders over $150","heroStat3":"30-day returns","heroStat3Sub":"no questions asked","heroSub":"Hoodies and jackets, hung like a real shop. Drag the rail, tap a garment, pick your size and colour — then watch it fly straight into your cart.","heroTitle":"THE RAIL.","heroTitle2":"PICK IT OFF THE HANGER.","how1Text":"Scroll or drag sideways to browse every garment hanging on the rail.","how1Title":"1. Drag the rail","how2Text":"Open its detail panel, choose a size and a colour — the garment recolors live.","how2Title":"2. Tap a garment","how3Text":"Hit Add to cart and the piece flies up to the cart icon. That is the whole trick.","how3Title":"3. Watch it fly","howTitle":"How the rail works","langToggle":"العربية","navAbout":"About","navCart":"Cart","navRail":"The Rail","navShop":"Shop All","newsButton":"Subscribe","newsInvalid":"Please enter a valid email address.","newsPlaceholder":"you@example.com","newsSub":"New drops, restocks and rail-only offers. One email a week, no spam.","newsSuccess":"You are on the list — welcome to the rail.","newsTitle":"Join the rail list","noResults":"Nothing on the rail matches that search.","orderNumber":"Demo order number","orderSuccessText":"This was a demo order. No payment was taken and nothing will be shipped.","orderSuccessTitle":"Order placed — thank you!","p1Desc":"Heavyweight pullover hoodie with a double-lined hood and kangaroo pocket.","p1Name":"Atlas Hoodie","p2Desc":"Garment-dyed hoodie, soft inside, with ribbed cuffs and a drawcord hood.","p2Name":"Depot Hoodie","p3Desc":"Waxed canvas work jacket with brass snaps and four patch pockets.","p3Name":"Foundry Jacket","p4Desc":"Oversized hoodie in brushed fleece, dropped shoulders, long body.","p4Name":"Crane Hoodie","p5Desc":"Chore jacket in heavy twill with a corduroy collar and inside pocket.","p5Name":"Yard Jacket","p6Desc":"Bright, warm hoodie with a high collar and thumbhole cuffs.","p6Name":"Signal Hoodie","p7Desc":"Denim-style trucker jacket with copper rivets and a blanket lining.","p7Name":"Rivet Jacket","p8Desc":"Dark, quiet hoodie — the one you reach for after midnight.","p8Name":"Night Shift Hoodie","p9Desc":"Water-resistant dock jacket with a storm placket and hood in the collar.","p9Name":"Dock Worker Jacket","placeOrder":"Place demo order","quickAdd":"Quick add","railHint":"Drag the rail to browse — tap a garment to open it","railSub":"Nine pieces, hung in order. Drag sideways or use the arrows.","railTitle":"On the rail now","remove":"Remove","searchPlaceholder":"Search the rail…","selectSize":"Select size","selectSizeFirst":"Choose a size first","shipping":"Shipping","shippingFree":"Free","shippingNote":"Free over $150, otherwise $9","showing":"pieces on the rail","sizeLabel":"Size","soldOut":"Sold out","subtotal":"Subtotal","total":"Total","viewDetails":"View details"}
+{
+  "nav": {
+    "product": "The shop",
+    "features": "Parts",
+    "how": "Delivery",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Shop the rails",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Rails · shelves · hangers · parts",
+    "title": "The clothing rail shop",
+    "subtitle": "Rails, shelves, hangers and the small parts that keep them working. One warehouse in Cairo, next-day inside the city, and every part sold on its own so nothing goes in the bin for a missing foot.",
+    "proof": "48 products · next-day in Cairo · parts from EGP 45",
+    "trust": "3,100 orders since 2022",
+    "photoAlt": "A rail of clothes in a bright studio",
+    "caption": "The 1.5m rail with two shelves"
+  },
+  "panel": {
+    "label": "Best sellers",
+    "note": "Every product page lists the parts it is made of, with prices.",
+    "items": [
+      {
+        "name": "Rail 1.5m, black",
+        "meta": "Steel and oak · 55kg load",
+        "value": "EGP 4,200"
+      },
+      {
+        "name": "Shelf 1.5m, oak",
+        "meta": "Fits any HANGAR rail",
+        "value": "EGP 1,850"
+      },
+      {
+        "name": "Hangers, oak, 10",
+        "meta": "38cm, with a shoulder notch",
+        "value": "EGP 320"
+      },
+      {
+        "name": "Foot set, 4",
+        "meta": "Felt and rubber, adjustable",
+        "value": "EGP 90"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "48",
+        "label": "products, all held in one warehouse"
+      },
+      {
+        "value": "1",
+        "label": "day delivery inside Cairo"
+      },
+      {
+        "value": "45",
+        "label": "EGP for the cheapest part on the site"
+      },
+      {
+        "value": "3,100",
+        "label": "orders shipped since 2022"
+      }
+    ],
+    "note": "Stock levels on each product page are from the warehouse this morning."
+  },
+  "problem": {
+    "eyebrow": "Why a shop, not a brand",
+    "title": "A missing foot should cost 90 pounds, not a new rail",
+    "text": "Most furniture shops sell you a rail and disappear. Two years later a foot is lost, the shelf does not fit the new model, and the whole thing goes out with the rubbish.",
+    "items": [
+      {
+        "title": "Parts, always in stock",
+        "text": "Feet, wedges, brackets and rail ends, all listed with prices and held in the warehouse."
+      },
+      {
+        "title": "One rail, one system",
+        "text": "Every shelf and hanger on this site fits every rail we have sold since 2022."
+      },
+      {
+        "title": "Stock you can trust",
+        "text": "The number on the product page is the number in the warehouse this morning, not a hopeful estimate."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Parts",
+    "title": "What else is in the warehouse",
+    "items": [
+      {
+        "title": "Rails",
+        "text": "1.2m, 1.5m and 1.8m, in black steel or brushed steel, with oak or ash uprights."
+      },
+      {
+        "title": "Shelves",
+        "text": "Oak and ash, 1.2m and 1.5m, rated 18kg of folded clothes."
+      },
+      {
+        "title": "Hangers",
+        "text": "Oak and beech, in tens, with a shoulder notch that stops a shirt sliding."
+      },
+      {
+        "title": "Parts",
+        "text": "Feet, wedges, brackets, rail ends and the little spanner, from EGP 45."
+      },
+      {
+        "title": "Covers",
+        "text": "A cotton rail cover for storage, in two sizes, machine washable."
+      },
+      {
+        "title": "Trade",
+        "text": "Shops and stylists buy in tens at 20% off, with an invoice and a delivery slot."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Delivery",
+    "title": "How delivery works",
+    "items": [
+      {
+        "title": "Next day in Cairo",
+        "text": "Order before 4pm and it goes out the same evening, delivered the next day with a call first."
+      },
+      {
+        "title": "Three days elsewhere",
+        "text": "Alexandria, the Delta and Upper Egypt in three days, tracked, with cash on delivery available."
+      },
+      {
+        "title": "Parts by post",
+        "text": "Anything under 2kg goes as a parcel for EGP 45, which is how most parts orders ship."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Customers",
+    "title": "What customers say",
+    "items": [
+      {
+        "quote": "Ordered four feet on a Tuesday and had them Wednesday for 90 pounds. I have never seen a furniture shop do that.",
+        "name": "Heba Nabil",
+        "role": "Maadi",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "We fit out pop-up shops and buy the rails ten at a time. The trade price and the invoice make it easy.",
+        "name": "Omar Tawfik",
+        "role": "Retail fit-out, Cairo",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "What things cost",
+    "subtitle": "Free delivery over EGP 4,000. Parts ship as a parcel for EGP 45.",
+    "monthly": "Price",
+    "yearly": "Delivery",
+    "yearlyNote": "Parcel EGP 45",
+    "note": "Prices in EGP, VAT included.",
+    "popular": "Best seller",
+    "tiers": [
+      {
+        "name": "Rails",
+        "desc": "1.2m to 1.8m",
+        "priceMonthly": "EGP 3,600",
+        "priceYearly": "Next day",
+        "period": "from",
+        "features": [
+          "Black or brushed steel",
+          "Oak or ash uprights",
+          "55kg load",
+          "Parts available"
+        ],
+        "cta": "Shop the rails"
+      },
+      {
+        "name": "Shelves",
+        "desc": "1.2m and 1.5m",
+        "priceMonthly": "EGP 1,450",
+        "priceYearly": "Next day",
+        "period": "from",
+        "features": [
+          "Oak and ash",
+          "18kg load",
+          "Fits every rail",
+          "Brackets included"
+        ],
+        "cta": "Shop the rails"
+      },
+      {
+        "name": "Parts",
+        "desc": "Feet, wedges, brackets",
+        "priceMonthly": "EGP 45",
+        "priceYearly": "Parcel",
+        "period": "from",
+        "features": [
+          "Always in stock",
+          "Felt and rubber",
+          "Spanner included",
+          "Posted as a parcel"
+        ],
+        "cta": "Shop the rails"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you order",
+    "items": [
+      {
+        "q": "Will an old shelf fit a new rail?",
+        "a": "Yes. Every shelf and hanger on the site fits every rail sold since 2022, and the bracket has not changed."
+      },
+      {
+        "q": "Do you deliver outside Cairo?",
+        "a": "Everywhere in Egypt, three days outside Cairo and Giza, with cash on delivery available."
+      },
+      {
+        "q": "Can I buy a single foot?",
+        "a": "Yes, EGP 90 for a set of four, and single feet on request at the same price per foot."
+      }
+    ]
+  },
+  "final": {
+    "title": "Shop the rails",
+    "text": "Rails, shelves, hangers and the parts that keep them working, all in one warehouse.",
+    "cta": "Shop the rails",
+    "note": "Next day in Cairo · Parts from EGP 45 · Trade prices",
+    "photoAlt": "Shelves of folded clothes on a rail system"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Shop the rails",
+    "errorRequired": "Enter your email to open the shop.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The shop link is on its way.",
+    "privacyNote": "We use your email only for the shop link and your order."
+  },
+  "footer": {
+    "tagline": "A shop for rails, shelves, hangers and the small parts that keep them working.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo store notice. HANGAR keeps your order and address only.",
+    "termsText": "This is a demo store notice. Parts and rails can be returned within 30 days in resaleable condition."
+  },
+  "cookie": {
+    "text": "We use cookies to keep your basket and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo shop",
+    "backTop": "Back to top"
+  }
+}
